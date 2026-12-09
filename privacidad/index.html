@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Política de privacidad · Sana y Salva</title>
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<header><div class="c">
+  <h1>Política de privacidad de Sana y Salva</h1>
+  <p>Vigente desde el 9 de diciembre de 2026</p>
+</div></header>
+<main>
+
+<p>Sana y Salva es una app de seguridad personal para mujeres: botón SOS,
+trayecto compartido en vivo, contactos de confianza, grabación de evidencia y
+mensajería cifrada. Esta política explica qué datos usa la app, para qué, con
+quién se comparten y cómo puedes borrarlos.</p>
+
+<p class="nota"><strong>En resumen:</strong> no pedimos tu nombre real, tu
+correo ni tu teléfono para crear la cuenta. Tus mensajes están cifrados de
+extremo a extremo: ni nosotras podemos leerlos. No vendemos datos, no
+mostramos publicidad y no usamos herramientas de seguimiento o analítica.</p>
+
+<h2>1. Quién es responsable</h2>
+<p>La app Sana y Salva (identificador <code>cl.sanaysalva.app</code>) es
+desarrollada por Reiten, en Chile. Para cualquier consulta sobre privacidad
+escribe a <a href="mailto:reiitenn@gmail.com">reiitenn@gmail.com</a> o usa la
+sección «Sugerencias» de la app.</p>
+
+<h2>2. Qué datos usamos y para qué</h2>
+<table>
+<tr><th>Dato</th><th>Para qué</th><th>Dónde queda</th></tr>
+<tr><td>Usuario (un nombre que tú eliges)</td><td>Crear tu cuenta e iniciar sesión.</td><td>En el servidor, hasta que elimines tu cuenta.</td></tr>
+<tr><td>Contraseña y 6 palabras de recuperación</td><td>Proteger y recuperar tu cuenta.</td><td><strong>Nunca salen del teléfono.</strong> El servidor solo guarda valores derivados (Argon2id) que no permiten conocerlas.</td></tr>
+<tr><td>Ubicación precisa</td><td>Incluirla en la alerta SOS y en el trayecto que compartes. Solo se obtiene cuando tú activas una de esas funciones.</td><td>En el SOS por SMS va solo en el mensaje. En el trayecto en vivo se guarda en el servidor mientras está activo y se borra al tocar «Llegué bien» o, como máximo, un día después de que vence (máximo 24 h).</td></tr>
+<tr><td>Contactos de confianza (nombre y teléfono)</td><td>Saber a quién avisar en un SOS.</td><td>Solo en tu teléfono, cifrados. Si los importas desde la agenda, solo se guardan los que eliges; el resto no se lee ni se guarda.</td></tr>
+<tr><td>Mensajes, reacciones y alertas por la app</td><td>Mensajería entre usuarias y avisos SOS a tus contactos de la app.</td><td>En el servidor, <strong>cifrados de extremo a extremo</strong>. El servidor ve quién habla con quién y cuándo, pero no el contenido.</td></tr>
+<tr><td>Grabaciones de audio (evidencia)</td><td>Guardar evidencia cuando tú lo pides.</td><td>En tu teléfono. Solo si eliges enviarla con un enlace, el audio se sube a un almacenamiento privado y el enlace vence en 7 días. El archivo queda guardado hasta que elimines tu cuenta.</td></tr>
+<tr><td>Sugerencias</td><td>Mejorar la app.</td><td>En el servidor. Son anónimas por defecto. Incluyen la versión de la app y el modelo del teléfono para entender problemas.</td></tr>
+<tr><td>Reportes de otras usuarias</td><td>Moderar abusos (acoso, amenazas, suplantación).</td><td>En el servidor. Si al reportar decides compartir mensajes, el equipo de moderación puede leer <em>esos</em> mensajes, que tú misma eliges.</td></tr>
+<tr><td>Identificador de notificaciones del teléfono (token de Firebase Cloud Messaging)</td><td>Enviarte avisos (por ejemplo, una alerta SOS de un contacto o un mensaje nuevo).</td><td>En el servidor, ligado a tu cuenta. Se borra al cerrar sesión, al eliminar la cuenta o cuando deja de ser válido. Google solo recibe el identificador y un aviso de texto fijo, nunca el contenido de tus mensajes ni nombres.</td></tr>
+<tr><td>Huella de tu IP (SHA-256 con sal)</td><td>Limitar abusos (por ejemplo, creación masiva de cuentas o de sugerencias).</td><td>En el servidor, sin la IP en claro. Se borra en 2 días o menos.</td></tr>
+</table>
+
+<p>La app no accede a tus fotos, archivos, cámara ni historial de navegación.
+El micrófono solo se usa mientras grabas evidencia.</p>
+
+<h2>3. Permisos del teléfono</h2>
+<ul>
+<li><strong>Ubicación:</strong> para el SOS y el trayecto. Solo mientras usas esas funciones. Para que el trayecto siga con la pantalla apagada, la app muestra una notificación permanente (servicio en primer plano). No pedimos ubicación «todo el tiempo».</li>
+<li><strong>Micrófono:</strong> para grabar evidencia cuando tú lo pides.</li>
+<li><strong>Contactos:</strong> para elegir contactos de confianza desde tu agenda.</li>
+<li><strong>Notificaciones:</strong> para avisarte del trayecto activo y de los atajos con botones.</li>
+<li><strong>Huella o bloqueo de pantalla:</strong> para abrir la app de forma segura. La huella nunca sale del sistema del teléfono.</li>
+<li><strong>Botones de volumen con la pantalla apagada:</strong> si activas los atajos, un servicio en primer plano reconoce el patrón de botones para pedir ayuda sin mirar el teléfono. No graba ni envía nada más.</li>
+</ul>
+
+<h2>4. Con quién se comparten</h2>
+<ul>
+<li><strong>Las personas que tú eliges</strong>: tus contactos reciben el SOS, el enlace del trayecto o el enlace de un audio porque tú lo envías.</li>
+<li><strong>Proveedor de servidor</strong>: los datos del servidor se guardan en Supabase, que actúa como encargado de tratamiento y no puede leer los mensajes cifrados.</li>
+<li><strong>Google (Firebase Cloud Messaging)</strong>: entrega las notificaciones. Recibe solo el identificador del teléfono y un texto fijo, sin contenido.</li>
+<li><strong>Mapas</strong>: la página del trayecto en vivo carga el mapa desde los servidores de mapas de Esri (ArcGIS) y la librería Leaflet desde unpkg.com; ellos ven la dirección IP de quien abre el enlace, como cualquier sitio web.</li>
+<li><strong>SMS y WhatsApp</strong>: cuando la alerta sale por SMS o WhatsApp, la envía la app de mensajes de tu teléfono o WhatsApp, con sus propias condiciones.</li>
+<li><strong>Autoridades</strong>: solo si una ley chilena lo exige mediante una orden válida. Aun así, no podemos entregar el contenido de mensajes cifrados porque no lo tenemos.</li>
+</ul>
+<p>No vendemos ni arrendamos datos. No hay publicidad ni seguimiento entre apps.</p>
+
+<h2>5. Seguridad</h2>
+<p>Todas las conexiones usan HTTPS. Los datos en el teléfono se cifran con
+ChaCha20-Poly1305 y la clave queda en el almacén seguro del sistema. Los
+mensajes se cifran de extremo a extremo (X25519 + XChaCha20-Poly1305). La app
+no se respalda en la nube de Google, y las pantallas de las palabras de
+recuperación no permiten capturas.</p>
+
+<h2>6. Cuánto tiempo guardamos los datos</h2>
+<ul>
+<li>Cuenta, mensajes y audios subidos: hasta que elimines tu cuenta.</li>
+<li>Posiciones de un trayecto: se borran al terminarlo o, como máximo, un día después de que vence.</li>
+<li>Huellas de IP para límites de uso: 2 días como máximo.</li>
+<li>Sugerencias: se conservan para mejorar la app; al eliminar tu cuenta quedan sin autora.</li>
+</ul>
+
+<h2>7. Cómo eliminar tu cuenta y tus datos</h2>
+<p>En la app: menú de tu cuenta (arriba a la derecha) → <strong>Eliminar
+cuenta</strong>, y confirma con tu contraseña. Se borran al instante tu
+cuenta, tus mensajes, tus contactos de la app, tus audios subidos y todos los
+datos guardados en el teléfono. Si ya no tienes la app, mira
+<a href="../eliminar-cuenta/">cómo pedir la eliminación</a>.</p>
+
+<h2>8. Tus derechos</h2>
+<p>Puedes pedir acceso, rectificación, eliminación u oposición al tratamiento
+de tus datos (Ley N° 19.628 y Ley N° 21.719 de Chile) escribiendo al correo de
+la sección 1. Respondemos en un plazo máximo de 30 días.</p>
+
+<h2>9. Menores de edad</h2>
+<p>La app está pensada para personas de 13 años o más. Si eres menor de 18,
+te recomendamos usarla con el conocimiento de una persona adulta de confianza.</p>
+
+<h2>10. Cambios a esta política</h2>
+<p>Si cambia algo importante, lo avisaremos en la app antes de que empiece a
+regir. La fecha de arriba indica la última versión.</p>
+
+<p class="nota"><strong>En una emergencia, llama al 133 (Carabineros) o al
+1455 (Fono Orientación en Violencia contra la Mujer).</strong> Sana y Salva
+ayuda a avisar a tus contactos, pero no reemplaza a los servicios de
+emergencia.</p>
+</main>
+<footer>Sana y Salva · <a href="../eliminar-cuenta/">Eliminar cuenta</a></footer>
+</body>
+</html>
