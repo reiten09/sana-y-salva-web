@@ -42,6 +42,7 @@ sección «Sugerencias» de la app.</p>
 <tr><td>Grabaciones de audio (evidencia)</td><td>Guardar evidencia cuando tú lo pides.</td><td>En tu teléfono. Solo si eliges enviarla con un enlace, el audio se sube a un almacenamiento privado y el enlace vence en 7 días. El archivo queda guardado hasta que elimines tu cuenta.</td></tr>
 <tr><td>Sugerencias</td><td>Mejorar la app.</td><td>En el servidor. Son anónimas por defecto. Incluyen la versión de la app y el modelo del teléfono para entender problemas.</td></tr>
 <tr><td>Reportes de otras usuarias</td><td>Moderar abusos (acoso, amenazas, suplantación).</td><td>En el servidor. Si al reportar decides compartir mensajes, el equipo de moderación puede leer <em>esos</em> mensajes, que tú misma eliges.</td></tr>
+<tr><td>Identificador de notificaciones del teléfono (token de Firebase Cloud Messaging)</td><td>Enviarte avisos (por ejemplo, una alerta SOS de un contacto o un mensaje nuevo).</td><td>En el servidor, ligado a tu cuenta. Se borra al cerrar sesión, al eliminar la cuenta o cuando deja de ser válido. Google solo recibe el identificador y un aviso de texto fijo, nunca el contenido de tus mensajes ni nombres.</td></tr>
 <tr><td>Huella de tu IP (SHA-256 con sal)</td><td>Limitar abusos (por ejemplo, creación masiva de cuentas o de sugerencias).</td><td>En el servidor, sin la IP en claro. Se borra en 2 días o menos.</td></tr>
 </table>
 
@@ -62,6 +63,7 @@ El micrófono solo se usa mientras grabas evidencia.</p>
 <ul>
 <li><strong>Las personas que tú eliges</strong>: tus contactos reciben el SOS, el enlace del trayecto o el enlace de un audio porque tú lo envías.</li>
 <li><strong>Proveedor de servidor</strong>: los datos del servidor se guardan en Supabase, que actúa como encargado de tratamiento y no puede leer los mensajes cifrados.</li>
+<li><strong>Google (Firebase Cloud Messaging)</strong>: entrega las notificaciones. Recibe solo el identificador del teléfono y un texto fijo, sin contenido.</li>
 <li><strong>Mapas</strong>: la página del trayecto en vivo carga el mapa desde los servidores de mapas de Esri (ArcGIS) y la librería Leaflet desde unpkg.com; ellos ven la dirección IP de quien abre el enlace, como cualquier sitio web.</li>
 <li><strong>SMS y WhatsApp</strong>: cuando la alerta sale por SMS o WhatsApp, la envía la app de mensajes de tu teléfono o WhatsApp, con sus propias condiciones.</li>
 <li><strong>Autoridades</strong>: solo si una ley chilena lo exige mediante una orden válida. Aun así, no podemos entregar el contenido de mensajes cifrados porque no lo tenemos.</li>
